@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset password from Settings > Security."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase."
+  },
+  {
+    "title": "Two-Factor Authentication",
+    "content": "Enable two-factor authentication from Settings > Security > Two-Factor Authentication."
+  },
+  {
+    "title": "Change Email",
+    "content": "You can change your email address from Settings > Profile after verifying your current password."
+  },
+  {
+    "title": "Subscription Upgrade",
+    "content": "To upgrade a plan, go to Settings > Billing > Subscription and choose a new plan."
+  }
+]
